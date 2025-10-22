@@ -1,0 +1,36 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+body{
+  background-color: #f9cb58;
+}
+img{
+  max-width:300px;
+  max-height: 500px;
+  margin:3px;
+}
+.heading{
+  margin-left: 60px;
+  margin-right:60px;
+  border-radius: 10px;
+  background-color: orange;
+}
+.foodFotos{
+  padding:5px;
+  font-family: 'Varela Round', sans-serif;
+}
+.description{
+  padding:5px;
+  font-family: 'Varela Round', sans-serif;
+  background-color: #f25d26;
+}
+.photographer{
+  font-family: 'Varela Round', sans-serif;
+  padding:5px;
+}
+.photoCollection{
+  display:flex;
+  justify-content: space-evenly;
+  flex-wrap:wrap;
+}
